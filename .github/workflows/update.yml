@@ -1,0 +1,30 @@
+# Every hour: looks at the public repositories, rebuilds the page and publishes it if anything changed.
+name: Update the projects page
+on:
+  schedule: [{ cron: '41 * * * *' }]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [projects.json, template.html, inspire.html, update.py, .github/workflows/update.yml]
+permissions:
+  contents: write
+  pages: write
+  actions: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update.py
+      - name: Publish if anything changed
+        run: |
+          git add -A index.html seen.json
+          if git diff --cached --quiet; then echo "Already up to date"; exit 0; fi
+          git -c user.name="projects-page" -c user.email="actions@users.noreply.github.com" commit -m "Update projects"
+          git pull --rebase && git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Stop GitHub switching off the hourly check after 60 quiet days
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/enable"

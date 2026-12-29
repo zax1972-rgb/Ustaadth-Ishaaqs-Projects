@@ -1,0 +1,100 @@
+{
+ "tilaawah-web": {
+  "title": "SchoolTilaawah",
+  "desc": "",
+  "icon": "https://zax1972-rgb.github.io/tilaawah-web/img/apple-touch-icon.png",
+  "base_title": "SchoolTilaawah",
+  "base_desc": ""
+ },
+ "Fruity-deeds": {
+  "title": "Noor ul Islam Quraan and behaviour tracker",
+  "desc": "",
+  "icon": "https://zax1972-rgb.github.io/Fruity-deeds/apple-touch-icon.png",
+  "base_title": "Noor ul Islam Quraan and behaviour tracker",
+  "base_desc": ""
+ },
+ "Islamic-Studies": {
+  "title": "Deen Explorers – Islamic Studies lessons, games and quizzes",
+  "desc": "Interactive Islamic Studies lessons, games and quizzes for Years 1 to 10.",
+  "icon": "https://zax1972-rgb.github.io/Islamic-Studies/img/icon-180.png",
+  "base_title": "Deen Explorers – Islamic Studies lessons, games and quizzes",
+  "base_desc": "Interactive Islamic Studies lessons, games and quizzes for Years 1 to 10."
+ },
+ "Audio-Qaaidah-": {
+  "title": "Audio Qaaidah – Mushaf font",
+  "desc": "",
+  "icon": "",
+  "base_title": "Audio Qaaidah – Mushaf font",
+  "base_desc": ""
+ },
+ "K2S-Arabic": {
+  "title": "Arabic · Learn",
+  "desc": "",
+  "icon": "https://zax1972-rgb.github.io/K2S-Arabic/icon.png",
+  "base_title": "Arabic · Learn",
+  "base_desc": ""
+ },
+ "hans-wehr": {
+  "title": "Hans Wehr Root Dictionary",
+  "desc": "",
+  "icon": "https://zax1972-rgb.github.io/hans-wehr/icons/apple-touch-icon.png",
+  "base_title": "Hans Wehr Root Dictionary",
+  "base_desc": ""
+ },
+ "FSTU-Urdu-Rosetta-Stone": {
+  "title": "Urdu in Pictures",
+  "desc": "Learn Urdu through pictures and sound: 38 lessons of listening, reading, grammar, writing and speaking, with a test for each and flashcards. Works offline.",
+  "icon": "https://zax1972-rgb.github.io/FSTU-Urdu-Rosetta-Stone/icon-180.png",
+  "base_title": "Urdu in Pictures",
+  "base_desc": "Learn Urdu through pictures and sound: 38 lessons of listening, reading, grammar, writing and speaking, with a test for each and flashcards. Works offline."
+ },
+ "FSTU-Urdu": {
+  "title": "Urdu textbook",
+  "desc": "An interactive reader for Urdu textbooks, with tap-to-translate words, flashcards, quizzes, audio and grammar practice.",
+  "icon": "https://zax1972-rgb.github.io/FSTU-Urdu/icon-180.png",
+  "base_title": "Urdu textbook",
+  "base_desc": "An interactive reader for Urdu textbooks, with tap-to-translate words, flashcards, quizzes, audio and grammar practice."
+ },
+ "Fiqh-Encyclopedia-": {
+  "title": "Fiqh Encyclopedia",
+  "desc": "The four Sunni schools side by side on each issue, in Arabic and English, with passages from 339 books of fiqh.",
+  "icon": "https://zax1972-rgb.github.io/Fiqh-Encyclopedia-/icons/apple-180.png",
+  "base_title": "Fiqh Encyclopedia",
+  "base_desc": "The four Sunni schools side by side on each issue, in Arabic and English, with passages from 339 books of fiqh."
+ },
+ "Fiqh-Compendium": {
+  "title": "Fiqh Compendium",
+  "desc": "The four Sunni schools of law side by side, in Arabic and English, with every opinion linked to the page of its source book.",
+  "icon": "https://zax1972-rgb.github.io/Fiqh-Compendium/icons/180.png",
+  "base_title": "Fiqh Compendium",
+  "base_desc": "The four Sunni schools of law side by side, in Arabic and English, with every opinion linked to the page of its source book."
+ },
+ "Al-Fiqh-Al-Islamiy": {
+  "title": "Fiqh Compendium from al-Zuhayli",
+  "desc": "",
+  "icon": "https://zax1972-rgb.github.io/Al-Fiqh-Al-Islamiy/icons/apple-180.png",
+  "base_title": "Fiqh Compendium from al-Zuhayli",
+  "base_desc": ""
+ },
+ "Al-Hidaayah": {
+  "title": "Hanafi Fiqh Compendium",
+  "desc": "Hanafi law from al-Hidayah: the views of Abu Hanifah, Abu Yusuf, Muhammad and Zufar side by side, in Arabic and English, each linked to its page.",
+  "icon": "https://zax1972-rgb.github.io/Al-Hidaayah/icons/apple.png",
+  "base_title": "Hanafi Fiqh Compendium",
+  "base_desc": "Hanafi law from al-Hidayah: the views of Abu Hanifah, Abu Yusuf, Muhammad and Zufar side by side, in Arabic and English, each linked to its page."
+ },
+ "Al-Qudury": {
+  "title": "Hanafi Fiqh Compendium: al-Quduri",
+  "desc": "Hanafi law from Mukhtasar al-Quduri in Arabic and English: the views of Abu Hanifah, Abu Yusuf and Muhammad side by side, with every Arabic word linked to Lane's Lexicon.",
+  "icon": "https://zax1972-rgb.github.io/Al-Qudury/icon-180.png",
+  "base_title": "Hanafi Fiqh Compendium: al-Quduri",
+  "base_desc": "Hanafi law from Mukhtasar al-Quduri in Arabic and English: the views of Abu Hanifah, Abu Yusuf and Muhammad side by side, with every Arabic word linked to Lane's Lexicon."
+ },
+ "Aqeedah-Compendium": {
+  "title": "Aqeedah Compendium",
+  "desc": "The Athari, Ash'ari and Maturidi schools of creed side by side, in Arabic and English, with every view linked to the page of its source book.",
+  "icon": "https://zax1972-rgb.github.io/Aqeedah-Compendium/icons/180.png",
+  "base_title": "Aqeedah Compendium",
+  "base_desc": "The Athari, Ash'ari and Maturidi schools of creed side by side, in Arabic and English, with every view linked to the page of its source book."
+ }
+}
