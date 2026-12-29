@@ -34,6 +34,13 @@
   "base_title": "Arabic · Learn",
   "base_desc": ""
  },
+ "Learn-Classical-Arabic-Rosetta-Stone-Style": {
+  "title": "Classical Arabic in Pictures",
+  "desc": "Learn Classical Arabic grammar through pictures and sound: the 56 lessons of Hidayat al-Nahw, with i‘rab, a test for each lesson and flashcards. Works offline.",
+  "icon": "https://zax1972-rgb.github.io/Learn-Classical-Arabic-Rosetta-Stone-Style/icon-180.png",
+  "base_title": "Classical Arabic in Pictures",
+  "base_desc": "Learn Classical Arabic grammar through pictures and sound: the 56 lessons of Hidayat al-Nahw, with i‘rab, a test for each lesson and flashcards. Works offline."
+ },
  "hans-wehr": {
   "title": "Hans Wehr Root Dictionary",
   "desc": "",

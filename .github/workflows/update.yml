@@ -1,7 +1,7 @@
-# Every hour: looks at the public repositories, rebuilds the page and publishes it if anything changed.
+# Asked to run every 15 minutes, though GitHub often leaves hours between runs (live.js covers the gap). Looks at the public repositories, rebuilds the page and publishes it if anything changed.
 name: Update the projects page
 on:
-  schedule: [{ cron: '41 * * * *' }]
+  schedule: [{ cron: '4,19,34,49 * * * *' }]
   workflow_dispatch:
   push:
     branches: [main]

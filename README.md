@@ -1,6 +1,6 @@
 # Ustaadth Ishaaqs Projects
 
-One page with links to all of Ustaadth Ishaaq's websites. It updates itself every hour:
+One page with links to all of Ustaadth Ishaaq's websites. Each time someone opens it, it looks for new and updated projects (`live.js`). GitHub also rebuilds it a few times a day (`update.py`):
 
 - a new public repository appears once its website (GitHub Pages) is switched on, with the site's own title, description and icon
 - the "Updated" dates follow each repository

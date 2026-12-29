@@ -1,4 +1,5 @@
-"""Rebuilds index.html from the public repositories on GitHub. Run every hour by .github/workflows/update.yml.
+"""Rebuilds index.html from the public repositories on GitHub. Run by .github/workflows/update.yml, which GitHub starts a few times a day.
+live.js does the same in the visitor's browser each time the page is opened, so new projects show straight away.
 
 projects.json holds the chosen names, blurbs, pictures and order. A repository that is not in it is added by itself
 once its website is switched on, using the site's own title, description and icon.
@@ -80,6 +81,7 @@ ART = {
     'qaa': img('lan-gold', 'hang') + word('ا ب ت', 'letters'),
     'arb': img('apple', 'mid') + word('تُفَّاحَةٌ', 'word'),
     'wehr': img('bg_library', 'fill shelf', 1200, 675) + img('lan-gold', 'hang') + word('قاموس'),
+    'nahw': img('nahw', 'fill nahwpic') + word('الهداية في النحو'),
     'urdu': img('lan-gold', 'hang') + word('اردو', 'ur', 'ur'),
     'urdupics': img('urdu-masjid', 'mid') + word('مسجد', 'ur', 'ur'),
 }
@@ -95,7 +97,7 @@ def when(iso):
 
 def card(p):
     c, pic = art(p)
-    return (f'<li><a class="gate {c}" href="{e(p["url"])}"><span class="gw"><span class="gold"><span class="in">{pic}</span></span></span>'
+    return (f'<li data-repo="{e(p["repo"])}"><a class="gate {c}" href="{e(p["url"])}"><span class="gw"><span class="gold"><span class="in">{pic}</span></span></span>'
             f'<span class="txt"><strong>{e(p["name"])}</strong><span class="d">{e(p["blurb"])}</span>{when(p["pushed"])}</span></a></li>')
 
 live = {r['name']: r for r in repos() if not r.get('private') and not r.get('fork') and not r.get('archived')}
@@ -106,7 +108,7 @@ order = [n for n in known if n in live] + sorted((n for n in live if n not in kn
 cards, new_seen = [], {}
 for name in order:
     r = live[name]; owner = r['owner']['login']; url = f'https://{owner}.github.io/{name}/'
-    p = dict(known.get(name, {}), url=url, pushed=r['pushed_at'])
+    p = dict(known.get(name, {}), repo=name, url=url, pushed=r['pushed_at'])
     old = seen.get(name)
     try: title, desc, icon = site(url)
     except (urllib.error.URLError, TimeoutError) as err:
@@ -134,7 +136,7 @@ for key, title in cfg['sections'].items():
     mine = [card(p) for p in cards if p['section'] == key]
     if not mine and key != 'quran': continue
     extra = open('inspire.html', encoding='utf-8').read() if key == 'quran' and 'inspire' in live else ''
-    out += f'<section class="{key}"><h2>{title}</h2>\n<ul>\n' + '\n'.join(mine) + f'\n</ul>\n{extra}</section>\n'
-open('index.html', 'w', encoding='utf-8').write(open('template.html', encoding='utf-8').read().replace('<!--PROJECTS-->', out))
+    out += f'<section class="{key}" data-sec="{key}"><h2>{title}</h2>\n<ul>\n' + '\n'.join(mine) + f'\n</ul>\n{extra}</section>\n'
+open('index.html', 'w', encoding='utf-8').write(open('template.html', encoding='utf-8').read().replace('<!--PROJECTS-->', out).replace('/*CFG*/', json.dumps({'accounts': cfg['accounts'], 'hide': cfg['hide']})))
 json.dump(new_seen, open('seen.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(cards), 'projects on the page')
