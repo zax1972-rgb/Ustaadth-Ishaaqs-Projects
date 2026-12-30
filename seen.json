@@ -5,7 +5,7 @@
   "icon": "https://zax1972-rgb.github.io/tilaawah-web/img/apple-touch-icon.png",
   "base_title": "SchoolTilaawah",
   "base_desc": "",
-  "n": 173
+  "n": 182
  },
  "Fruity-deeds": {
   "title": "Noor ul Islam Quraan and behaviour tracker",
@@ -13,7 +13,7 @@
   "icon": "https://zax1972-rgb.github.io/Fruity-deeds/apple-touch-icon.png",
   "base_title": "Noor ul Islam Quraan and behaviour tracker",
   "base_desc": "",
-  "n": 1
+  "n": 2
  },
  "Islamic-Studies": {
   "title": "Deen Explorers – Islamic Studies lessons, games and quizzes",
@@ -53,7 +53,7 @@
   "icon": "https://zax1972-rgb.github.io/hans-wehr/icons/apple-touch-icon.png",
   "base_title": "Hans Wehr Root Dictionary",
   "base_desc": "",
-  "n": 27
+  "n": 28
  },
  "FSTU-Urdu-Rosetta-Stone": {
   "title": "Urdu in Pictures",
@@ -61,7 +61,7 @@
   "icon": "https://zax1972-rgb.github.io/FSTU-Urdu-Rosetta-Stone/icon-180.png",
   "base_title": "Urdu in Pictures",
   "base_desc": "Learn Urdu through pictures and sound: 38 lessons of listening, reading, grammar, writing and speaking, with a test for each and flashcards. Works offline.",
-  "n": 17
+  "n": 18
  },
  "FSTU-Urdu": {
   "title": "Urdu textbook",
@@ -109,7 +109,7 @@
   "icon": "https://zax1972-rgb.github.io/Al-Qudury/icon-180.png",
   "base_title": "Hanafi Fiqh Compendium: al-Quduri",
   "base_desc": "Hanafi law from Mukhtasar al-Quduri in Arabic and English: the views of Abu Hanifah, Abu Yusuf and Muhammad side by side, with every Arabic word linked to Lane's Lexicon.",
-  "n": 22
+  "n": 23
  },
  "Aqeedah-Compendium": {
   "title": "Aqeedah Compendium",
