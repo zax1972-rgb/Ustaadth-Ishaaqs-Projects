@@ -6,7 +6,7 @@ once its website is switched on, using the site's own title, description and ico
 """
 import html, json, os, re, sys, urllib.error, urllib.request
 from datetime import datetime
-from urllib.parse import urljoin
+from urllib.parse import quote, urljoin
 from zoneinfo import ZoneInfo
 
 cfg = json.load(open('projects.json', encoding='utf-8'))
@@ -91,6 +91,18 @@ def art(p):
     if p.get('icon'): return 'auto qaa', img('lan-gold', 'hang') + f'<img class="mid" src="{e(p["icon"])}" alt="" loading="lazy">'
     return 'book', img('gar7', 'fill top', 540, 960)
 
+def visits(path):
+    """how many visitors GoatCounter has for a path; None if it can't be reached"""
+    # GoatCounter keeps each answer for hours; a start date that changes (always before the sites began) gets a fresh one
+    day = int(datetime.now().timestamp() // 1800) % 28 + 1
+    try: return int(re.sub(r'\D', '', json.loads(get(f'https://zax1972.goatcounter.com/counter/{quote(path, safe="")}.json?start=2026-11-{day:02}'))['count']) or 0)
+    except urllib.error.HTTPError as err: return 0 if err.code == 404 else None
+    except (urllib.error.URLError, TimeoutError, ValueError, KeyError): return None
+
+def badge(path, kind, n, always):
+    text = f'{n:,} {kind}{"" if n == 1 else "s"}' if n is not None else ''
+    return f'<span class="vis" data-count="{e(path)}" data-kind="{kind}"{" data-always" if always else ""}{"" if n or (always and n is not None) else " hidden"}>{"👁️ " + text if text else ""}</span>'
+
 def when(iso):
     d = datetime.fromisoformat(iso.replace('Z', '+00:00')).astimezone(ZoneInfo('Europe/London'))
     return f'<time datetime="{d:%Y-%m-%d}">Updated {d.day} {d:%B %Y}</time>'
@@ -98,7 +110,7 @@ def when(iso):
 def card(p):
     c, pic = art(p)
     return (f'<li data-repo="{e(p["repo"])}"><a class="gate {c}" href="{e(p["url"])}"><span class="gw"><span class="gold"><span class="in">{pic}</span></span></span>'
-            f'<span class="txt"><strong>{e(p["name"])}</strong><span class="d">{e(p["blurb"])}</span>{when(p["pushed"])}</span></a></li>')
+            f'<span class="txt"><span class="hd"><strong>{e(p["name"])}</strong>{p["badge"]}</span><span class="d">{e(p["blurb"])}</span>{when(p["pushed"])}</span></a></li>')
 
 live = {r['name']: r for r in repos() if not r.get('private') and not r.get('fork') and not r.get('archived')}
 if not live: sys.exit('GitHub returned no repositories, so the page is left as it was.')
@@ -128,6 +140,11 @@ for name in order:
         p['section'] = section(' '.join((name, title, p['blurb'])))
         new_seen[name] = {'title': title, 'desc': desc, 'icon': icon}
         print('added by itself:', name, '->', p['section'])
+    path = p.get('count', f'/{name}/unique-visitors')
+    n = visits(path)
+    if n is None and old: n = old.get('n')
+    new_seen[name]['n'] = n
+    p['badge'] = badge(path, p.get('counts', 'visitor'), n, name in known)
     cards.append(p)
 if not cards: sys.exit('No websites answered, so the page is left as it was.')
 
@@ -135,7 +152,7 @@ out = ''
 for key, title in cfg['sections'].items():
     mine = [card(p) for p in cards if p['section'] == key]
     if not mine and key != 'quran': continue
-    extra = open('inspire.html', encoding='utf-8').read() if key == 'quran' and 'inspire' in live else ''
+    extra = open('inspire.html', encoding='utf-8').read().replace('<!--COUNT-->', badge('/inspire/visitors', 'visitor', visits('/inspire/visitors'), True)) if key == 'quran' and 'inspire' in live else ''
     out += f'<section class="{key}" data-sec="{key}"><h2>{title}</h2>\n<ul>\n' + '\n'.join(mine) + f'\n</ul>\n{extra}</section>\n'
 open('index.html', 'w', encoding='utf-8').write(open('template.html', encoding='utf-8').read().replace('<!--PROJECTS-->', out).replace('/*CFG*/', json.dumps({'accounts': cfg['accounts'], 'hide': cfg['hide']})))
 json.dump(new_seen, open('seen.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

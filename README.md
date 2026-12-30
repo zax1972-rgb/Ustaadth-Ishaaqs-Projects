@@ -8,3 +8,5 @@ One page with links to all of Ustaadth Ishaaq's websites. Each time someone open
 - a repository that is deleted or made private is removed
 
 To choose the words, picture or order yourself, edit `projects.json`. To leave a repository out, add its name to `hide`. The page is made by `update.py`, so do not edit `index.html`.
+
+**Visitor numbers** come from GoatCounter (zax1972.goatcounter.com). Each project is read from `/<repository>/unique-visitors` unless `projects.json` gives another `count`. SchoolTilaawah and Hans Wehr count visits (`"counts":"visit"`), the others count each device once. A new project shows a number once its site has a counter.
