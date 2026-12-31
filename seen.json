@@ -5,7 +5,7 @@
   "icon": "https://zax1972-rgb.github.io/tilaawah-web/img/apple-touch-icon.png",
   "base_title": "SchoolTilaawah",
   "base_desc": "",
-  "n": 195
+  "n": 199
  },
  "Fruity-deeds": {
   "title": "Noor ul Islam Quraan and behaviour tracker",
@@ -13,7 +13,7 @@
   "icon": "https://zax1972-rgb.github.io/Fruity-deeds/apple-touch-icon.png",
   "base_title": "Noor ul Islam Quraan and behaviour tracker",
   "base_desc": "",
-  "n": 2
+  "n": 5
  },
  "Islamic-Studies": {
   "title": "Deen Explorers – Islamic Studies lessons, games and quizzes",
@@ -53,7 +53,7 @@
   "icon": "https://zax1972-rgb.github.io/hans-wehr/icons/apple-touch-icon.png",
   "base_title": "Hans Wehr Root Dictionary",
   "base_desc": "",
-  "n": 30
+  "n": 32
  },
  "FSTU-Urdu-Rosetta-Stone": {
   "title": "Urdu in Pictures",
@@ -117,6 +117,6 @@
   "icon": "https://zax1972-rgb.github.io/Aqeedah-Compendium/icons/180.png",
   "base_title": "Aqeedah Compendium",
   "base_desc": "The Athari, Ash'ari and Maturidi schools of creed side by side, in Arabic and English, with every view linked to the page of its source book.",
-  "n": 2
+  "n": 3
  }
 }
