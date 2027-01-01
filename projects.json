@@ -1,12 +1,13 @@
 {
  "accounts": ["zax1972-rgb", "ustishaaqnuips-glitch"],
  "hide": ["Ustaadth-Ishaaqs-Projects", "inspire"],
- "sections": {"quran": "Qur’an and Islamic Studies", "lang": "Arabic and Urdu", "books": "Fiqh and Aqeedah"},
+ "sections": {"quran": "Qur’an and Islamic Studies", "school": "School subjects", "lang": "Arabic and Urdu", "books": "Fiqh and Aqeedah"},
  "projects": [
   {"repo":"tilaawah-web","count":"/tilaawah-web/menu","counts":"visit","section":"quran","art":"til","name":"SchoolTilaawah","blurb":"The Qur’an reading app for Noor Ul Islam Primary School. Pupils open the Audio Qaaidah, the Bridge to Quraan or the mushaf and read aloud, and the app keeps a log of their reading time."},
   {"repo":"Fruity-deeds","section":"quran","art":"deeds","name":"Fruitful Deeds","blurb":"The school’s tracker for Qur’an memorisation and behaviour. Teachers record each pupil’s progress and points, and it stays in step on every computer, phone and tablet. You need a login."},
   {"repo":"Islamic-Studies","section":"quran","art":"deen","name":"Deen Explorers","blurb":"Interactive Islamic Studies lessons, games and quizzes for Years 1 to 10. It also has step-by-step guides to worship in all four schools. Finish a challenge and its lantern lights up."},
   {"repo":"Audio-Qaaidah-","section":"quran","art":"qaa","name":"Audio Qaaidah","blurb":"The Qaaidah booklet with sound, for anyone learning to read the Qur’an. It starts with the Arabic alphabet. Tap any letter or word to hear how it is said, or play a whole page."},
+  {"repo":"Fruit-Orchard","section":"school","art":"orchard","name":"Practice Orchard","blurb":"Practice in maths, English, science, geography, history and computing for Years 1 to 11. Pupils pick a skill and grow it from a seed into golden fruit. There are topic tests, SATs and GCSE practice, progress reports and a study timetable."},
   {"repo":"K2S-Arabic","section":"lang","art":"arb","name":"Arabic: Learn","blurb":"Arabic for Years 3 to 6. Each topic has a one-page recap with pictures and recordings, then games, quizzes and a Topic Challenge. No login is needed."},
   {"repo":"Learn-Classical-Arabic-Rosetta-Stone-Style","section":"lang","art":"nahw","name":"Hidayat al‑Nahw: Classical Arabic in Pictures","blurb":"Learn Arabic grammar through pictures and sound, following the 56 lessons of Hidayat al-Nahw. Every example sentence has its full i’rab, and each lesson ends with a test. There are flashcards too."},
   {"repo":"hans-wehr","count":"/hans-wehr/","counts":"visit","section":"lang","art":"wehr","name":"Hans Wehr Root Dictionary","blurb":"An Arabic to English dictionary that finds the root of a word in any form and lists every word from that root. Type the word, write it by hand or scan it with a camera, then save it to flashcards."},

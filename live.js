@@ -16,7 +16,7 @@
   const el = (t, c, s) => { const e = document.createElement(t); if (c) e.className = c; if (s) e.textContent = s; return e; };
   const pic = (src, c) => { const i = el('img', c); i.src = src; i.alt = ''; return i; };
   const date = (t, iso) => { const d = new Date(iso); t.dateTime = iso.slice(0, 10); t.textContent = 'Updated ' + d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/London' }); };
-  const section = (t) => /fiqh|aqeedah|aqidah|creed|hanafi|maliki|shafi|hanbali|compendium/i.test(t) ? 'books' : /arabic|urdu|dictionary|language|grammar|vocab/i.test(t) ? 'lang' : 'quran';
+  const section = (t) => /fiqh|aqeedah|aqidah|creed|hanafi|maliki|shafi|hanbali|compendium/i.test(t) ? 'books' : /\bmaths?\b|english|science|geography|history|computing|gcse|sats/i.test(t) && !/qur|islam|arabic|urdu/i.test(t) ? 'school' : /arabic|urdu|dictionary|language|grammar|vocab/i.test(t) ? 'lang' : 'quran';
   const short = (t) => { if (t.length <= 230) return t; const c = t.slice(0, 230), i = c.lastIndexOf('. '); return i > 60 ? c.slice(0, i + 1) : c.slice(0, c.lastIndexOf(' ')) + '…'; };
   async function add(r) {
     const url = `https://${r.o}.github.io/${r.n}/`, x = await fetch(url); if (!x.ok) return;

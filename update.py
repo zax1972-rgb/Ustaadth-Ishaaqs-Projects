@@ -67,6 +67,7 @@ def pretty(title, repo):
 def section(text):
     t = text.lower()
     if re.search(r'fiqh|aqeedah|aqidah|creed|hanafi|maliki|shafi|hanbali|compendium', t): return 'books'
+    if re.search(r'\bmaths?\b|english|science|geography|history|computing|gcse|sats', t) and not re.search(r'qur|islam|arabic|urdu', t): return 'school'
     if re.search(r'arabic|urdu|dictionary|language|grammar|vocab', t): return 'lang'
     return 'quran'
 
@@ -81,6 +82,7 @@ ART = {
     'qaa': img('lan-gold', 'hang') + word('ا ب ت', 'letters'),
     'arb': img('apple', 'mid') + word('تُفَّاحَةٌ', 'word'),
     'wehr': img('bg_library', 'fill shelf', 1200, 675) + img('lan-gold', 'hang') + word('قاموس'),
+    'orchard': img('orchard', 'fill', 480, 660),
     'nahw': img('nahw', 'fill nahwpic') + word('الهداية في النحو'),
     'urdu': img('lan-gold', 'hang') + word('اردو', 'ur', 'ur'),
     'urdupics': img('urdu-masjid', 'mid') + word('مسجد', 'ur', 'ur'),
