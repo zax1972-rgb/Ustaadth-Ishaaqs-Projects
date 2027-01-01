@@ -5,7 +5,7 @@
   "icon": "https://zax1972-rgb.github.io/tilaawah-web/img/apple-touch-icon.png",
   "base_title": "SchoolTilaawah",
   "base_desc": "",
-  "n": 228
+  "n": 229
  },
  "Fruity-deeds": {
   "title": "Noor ul Islam Quraan and behaviour tracker",
@@ -21,7 +21,7 @@
   "icon": "https://zax1972-rgb.github.io/Islamic-Studies/img/icon-180.png",
   "base_title": "Deen Explorers – Islamic Studies lessons, games and quizzes",
   "base_desc": "Interactive Islamic Studies lessons, games and quizzes for Years 1 to 10.",
-  "n": 3
+  "n": 4
  },
  "Audio-Qaaidah-": {
   "title": "Audio Qaaidah – Mushaf font",
@@ -54,6 +54,14 @@
   "base_title": "Classical Arabic in Pictures",
   "base_desc": "Learn Classical Arabic grammar through pictures and sound: the 56 lessons of Hidayat al-Nahw, with i‘rab, a test for each lesson and flashcards. Works offline.",
   "n": 27
+ },
+ "Iraab-Calculator": {
+  "title": "Iʿrāb Calculator",
+  "desc": "Type or paste an Arabic sentence and get its full iʿrāb, with the harakaat on every word. A fast mode gives the answers; a learning mode asks the questions, word by word.",
+  "icon": "https://zax1972-rgb.github.io/Iraab-Calculator/icons/icon-180.png",
+  "base_title": "Iʿrāb Calculator",
+  "base_desc": "Type or paste an Arabic sentence and get its full iʿrāb, with the harakaat on every word. A fast mode gives the answers; a learning mode asks the questions, word by word.",
+  "n": 0
  },
  "hans-wehr": {
   "title": "Hans Wehr Root Dictionary",

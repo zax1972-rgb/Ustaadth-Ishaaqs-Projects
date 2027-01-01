@@ -82,6 +82,7 @@ ART = {
     'qaa': img('lan-gold', 'hang') + word('ا ب ت', 'letters'),
     'arb': img('apple', 'mid') + word('تُفَّاحَةٌ', 'word'),
     'wehr': img('bg_library', 'fill shelf', 1200, 675) + img('lan-gold', 'hang') + word('قاموس'),
+    'iraab': img('iraab', 'fill', 660, 908),
     'orchard': img('orchard-real', 'fill', 480, 660),
     'nahw': img('nahw', 'fill nahwpic') + word('الهداية في النحو'),
     'urdu': img('lan-gold', 'hang') + word('اردو', 'ur', 'ur'),
