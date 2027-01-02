@@ -15,6 +15,14 @@
   "base_desc": "",
   "n": 6
  },
+ "The-Tree-of-Knowledge-Academy": {
+  "title": "The Tree of Knowledge Academy",
+  "desc": "",
+  "icon": "https://zax1972-rgb.github.io/The-Tree-of-Knowledge-Academy/img/apple-touch-icon.png",
+  "base_title": "The Tree of Knowledge Academy",
+  "base_desc": "",
+  "n": 7
+ },
  "Islamic-Studies": {
   "title": "Deen Explorers – Islamic Studies lessons, games and quizzes",
   "desc": "Interactive Islamic Studies lessons, games and quizzes for Years 1 to 10.",
@@ -37,7 +45,7 @@
   "icon": "https://zax1972-rgb.github.io/Fruit-Orchard/icon-180.png",
   "base_title": "Practice Orchard",
   "base_desc": "",
-  "n": 3
+  "n": 4
  },
  "K2S-Arabic": {
   "title": "Arabic · Learn",
@@ -61,7 +69,7 @@
   "icon": "https://zax1972-rgb.github.io/Iraab-Calculator/icons/icon-180.png",
   "base_title": "Iʿrāb Calculator",
   "base_desc": "Type or paste an Arabic sentence and get its full iʿrāb, with the harakaat on every word. A fast mode gives the answers; a learning mode asks the questions, word by word.",
-  "n": 5
+  "n": 6
  },
  "hans-wehr": {
   "title": "Hans Wehr Root Dictionary",
@@ -109,7 +117,7 @@
   "icon": "https://zax1972-rgb.github.io/Al-Fiqh-Al-Islamiy/icons/apple-180.png",
   "base_title": "Fiqh Compendium from al-Zuhayli",
   "base_desc": "",
-  "n": 6
+  "n": 7
  },
  "Al-Hidaayah": {
   "title": "Hanafi Fiqh Compendium",
@@ -117,7 +125,7 @@
   "icon": "https://zax1972-rgb.github.io/Al-Hidaayah/icons/apple.png",
   "base_title": "Hanafi Fiqh Compendium",
   "base_desc": "Hanafi law from al-Hidayah: the views of Abu Hanifah, Abu Yusuf, Muhammad and Zufar side by side, in Arabic and English, each linked to its page.",
-  "n": 7
+  "n": 8
  },
  "Al-Qudury": {
   "title": "Hanafi Fiqh Compendium: al-Quduri",
@@ -125,7 +133,7 @@
   "icon": "https://zax1972-rgb.github.io/Al-Qudury/icon-180.png",
   "base_title": "Hanafi Fiqh Compendium: al-Quduri",
   "base_desc": "Hanafi law from Mukhtasar al-Quduri in Arabic and English: the views of Abu Hanifah, Abu Yusuf and Muhammad side by side, with every Arabic word linked to Lane's Lexicon.",
-  "n": 25
+  "n": 26
  },
  "Aqeedah-Compendium": {
   "title": "Aqeedah Compendium",
@@ -133,6 +141,6 @@
   "icon": "https://zax1972-rgb.github.io/Aqeedah-Compendium/icons/180.png",
   "base_title": "Aqeedah Compendium",
   "base_desc": "The Athari, Ash'ari and Maturidi schools of creed side by side, in Arabic and English, with every view linked to the page of its source book.",
-  "n": 4
+  "n": 5
  }
 }

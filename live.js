@@ -25,7 +25,7 @@
     const m = d.querySelector('meta[name="description" i]'), blurb = short((m && m.content.trim()) || r.d || 'A new project.');
     const ic = d.querySelector('link[rel~="apple-touch-icon"]') || d.querySelector('link[rel~="icon"]'), href = ic && ic.getAttribute('href');
     const li = el('li'), a = el('a', 'gate auto qaa'), gw = el('span', 'gw'), g = el('span', 'gold'), n = el('span', 'in'), tx = el('span', 'txt'), t = el('time');
-    li.dataset.repo = r.n; a.href = url; n.append(pic('img/lan-gold.webp', 'hang')); if (href && !href.startsWith('data:')) n.append(pic(new URL(href, url).href, 'mid'));
+    li.dataset.repo = r.n; a.href = url; if (href && !href.startsWith('data:')) n.append(pic(new URL(href, url).href, 'mid')); else n.append(pic('img/lan-gold.webp', 'hang'));
     date(t, r.p); const hd = el('span', 'hd'), v = el('span', 'vis'); v.hidden = true; v.dataset.count = `/${r.n}/unique-visitors`; v.dataset.kind = 'visitor';
     hd.append(el('strong', '', title), v); tx.append(hd, el('span', 'd', blurb), t); g.append(n); gw.append(g); a.append(gw, tx); li.append(a);
     const s = document.querySelector(`[data-sec="${section(r.n + ' ' + title + ' ' + blurb)}"] ul`) || document.querySelector('[data-sec] ul'); s.append(li);

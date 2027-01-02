@@ -82,6 +82,7 @@ ART = {
     'qaa': img('lan-gold', 'hang') + word('ا ب ت', 'letters'),
     'arb': img('apple', 'mid') + word('تُفَّاحَةٌ', 'word'),
     'wehr': img('bg_library', 'fill shelf', 1200, 675) + img('lan-gold', 'hang') + word('قاموس'),
+    'tok': img('tok', 'fill', 660, 908),
     'iraab': img('iraab', 'fill', 660, 908),
     'orchard': img('orchard-real', 'fill', 480, 660),
     'nahw': img('nahw', 'fill nahwpic') + word('الهداية في النحو'),
@@ -91,7 +92,7 @@ ART = {
 def art(p):
     if p.get('art') in ART: return p['art'], ART[p['art']]
     if p.get('art'): return 'book', img(p['art'], 'fill top', 540, 960) + (word(e(p['ar'])) if p.get('ar') else '')
-    if p.get('icon'): return 'auto qaa', img('lan-gold', 'hang') + f'<img class="mid" src="{e(p["icon"])}" alt="" loading="lazy">'
+    if p.get('icon'): return 'auto qaa', f'<img class="mid" src="{e(p["icon"])}" alt="" loading="lazy">'
     return 'book', img('gar7', 'fill top', 540, 960)
 
 def visits(path):
