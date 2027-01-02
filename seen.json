@@ -5,7 +5,7 @@
   "icon": "https://zax1972-rgb.github.io/tilaawah-web/img/apple-touch-icon.png",
   "base_title": "SchoolTilaawah",
   "base_desc": "",
-  "n": 229
+  "n": 231
  },
  "Fruity-deeds": {
   "title": "Noor ul Islam Quraan and behaviour tracker",
@@ -37,7 +37,7 @@
   "icon": "https://zax1972-rgb.github.io/Fruit-Orchard/icon-180.png",
   "base_title": "Practice Orchard",
   "base_desc": "",
-  "n": 2
+  "n": 3
  },
  "K2S-Arabic": {
   "title": "Arabic · Learn",
@@ -61,7 +61,7 @@
   "icon": "https://zax1972-rgb.github.io/Iraab-Calculator/icons/icon-180.png",
   "base_title": "Iʿrāb Calculator",
   "base_desc": "Type or paste an Arabic sentence and get its full iʿrāb, with the harakaat on every word. A fast mode gives the answers; a learning mode asks the questions, word by word.",
-  "n": 0
+  "n": 5
  },
  "hans-wehr": {
   "title": "Hans Wehr Root Dictionary",
